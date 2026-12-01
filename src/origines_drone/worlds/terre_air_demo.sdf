@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<sdf version="1.10">
+  <world name="origines_terre_air">
+    <physics name="1ms" type="ignored"><max_step_size>0.001</max_step_size><real_time_factor>1.0</real_time_factor></physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <light type="directional" name="sun"><pose>0 0 10 0 0 0</pose><diffuse>0.9 0.9 0.9 1</diffuse><direction>-0.5 0.1 -0.9</direction></light>
+    <model name="sol"><static>true</static><link name="link"><collision name="c"><geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry></collision><visual name="v"><geometry><plane><normal>0 0 1</normal><size>20 20</size></plane></geometry><material><diffuse>0.10 0.11 0.13 1</diffuse></material></visual></link></model>
+    <model name="arena"><static>true</static>
+      <link name="north"><pose>0 2.05 .3 0 0 0</pose><collision name="c"><geometry><box><size>4.2 .1 .6</size></box></geometry></collision><visual name="v"><geometry><box><size>4.2 .1 .6</size></box></geometry><material><diffuse>.18 .19 .22 1</diffuse></material></visual></link>
+      <link name="south"><pose>0 -2.05 .3 0 0 0</pose><collision name="c"><geometry><box><size>4.2 .1 .6</size></box></geometry></collision><visual name="v"><geometry><box><size>4.2 .1 .6</size></box></geometry><material><diffuse>.18 .19 .22 1</diffuse></material></visual></link>
+      <link name="east"><pose>2.05 0 .3 0 0 0</pose><collision name="c"><geometry><box><size>.1 4 .6</size></box></geometry></collision><visual name="v"><geometry><box><size>.1 4 .6</size></box></geometry><material><diffuse>.18 .19 .22 1</diffuse></material></visual></link>
+      <link name="west"><pose>-2.05 0 .3 0 0 0</pose><collision name="c"><geometry><box><size>.1 4 .6</size></box></geometry></collision><visual name="v"><geometry><box><size>.1 4 .6</size></box></geometry><material><diffuse>.18 .19 .22 1</diffuse></material></visual></link>
+    </model>
+    <model name="caisse_bloquante"><static>true</static><pose>.5 0 .15 0 0 0</pose><link name="link"><collision name="c"><geometry><box><size>.3 .3 .3</size></box></geometry></collision><visual name="v"><geometry><box><size>.3 .3 .3</size></box></geometry><material><diffuse>.95 .48 .04 1</diffuse></material></visual></link></model>
+    <model name="origines_rover"><static>true</static><pose>-1.5 0 .08 0 0 0</pose><link name="chassis"><visual name="v"><geometry><box><size>.30 .20 .12</size></box></geometry><material><diffuse>.12 .13 .16 1</diffuse></material></visual><visual name="lidar"><pose>.02 0 .09 0 0 0</pose><geometry><cylinder><radius>.04</radius><length>.05</length></cylinder></geometry><material><diffuse>.95 .77 0 1</diffuse></material></visual></link></model>
+    <!-- Five visible components: frame, four motors/propellers, LiPo, flight controller, camera/GPS. -->
+    <model name="origines_drone"><static>true</static><pose>.30 -.20 1.50 0 0 0</pose>
+      <link name="frame"><visual name="body"><geometry><box><size>.18 .18 .05</size></box></geometry><material><diffuse>.05 .05 .06 1</diffuse></material></visual>
+        <visual name="arm1"><pose>.12 .12 0 0 0 .785</pose><geometry><box><size>.28 .025 .02</size></box></geometry><material><diffuse>.08 .08 .09 1</diffuse></material></visual>
+        <visual name="arm2"><pose>.12 -.12 0 0 0 -.785</pose><geometry><box><size>.28 .025 .02</size></box></geometry><material><diffuse>.08 .08 .09 1</diffuse></material></visual>
+        <visual name="battery_lipo"><pose>0 0 -.045 0 0 0</pose><geometry><box><size>.11 .07 .04</size></box></geometry><material><diffuse>.90 .62 .03 1</diffuse></material></visual>
+        <visual name="flight_controller"><pose>0 0 .04 0 0 0</pose><geometry><sphere><radius>.04</radius></sphere></geometry><material><diffuse>.95 .77 0 1</diffuse></material></visual>
+        <visual name="camera_gps"><pose>.10 0 -.03 0 .45 0</pose><geometry><sphere><radius>.025</radius></sphere></geometry><material><diffuse>.15 .55 .85 1</diffuse></material></visual>
+        <sensor name="downward_camera" type="camera"><pose>.08 0 -.04 0 .5 0</pose><topic>/drone/camera/image_raw</topic><update_rate>10</update_rate><camera><horizontal_fov>1.2</horizontal_fov><image><width>640</width><height>480</height><format>R8G8B8</format></image><clip><near>.1</near><far>10</far></clip></camera></sensor>
+        <sensor name="imu" type="imu"><topic>/drone/imu</topic><update_rate>50</update_rate></sensor>
+      </link>
+      <link name="motor_fl"><pose>.22 .22 0 0 0 0</pose><visual name="prop"><geometry><cylinder><radius>.06</radius><length>.012</length></cylinder></geometry><material><diffuse>.95 .77 0 1</diffuse></material></visual></link>
+      <link name="motor_fr"><pose>.22 -.22 0 0 0 0</pose><visual name="prop"><geometry><cylinder><radius>.06</radius><length>.012</length></cylinder></geometry><material><diffuse>.95 .77 0 1</diffuse></material></visual></link>
+      <link name="motor_rl"><pose>-.22 .22 0 0 0 0</pose><visual name="prop"><geometry><cylinder><radius>.06</radius><length>.012</length></cylinder></geometry><material><diffuse>.95 .77 0 1</diffuse></material></visual></link>
+      <link name="motor_rr"><pose>-.22 -.22 0 0 0 0</pose><visual name="prop"><geometry><cylinder><radius>.06</radius><length>.012</length></cylinder></geometry><material><diffuse>.95 .77 0 1</diffuse></material></visual></link>
+      <link name="landing_gear"><pose>0 0 -.12 0 0 0</pose><visual name="skid"><geometry><box><size>.22 .16 .02</size></box></geometry><material><diffuse>.20 .20 .22 1</diffuse></material></visual></link>
+    </model>
+  </world>
+</sdf>

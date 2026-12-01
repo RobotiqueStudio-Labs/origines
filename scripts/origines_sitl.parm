@@ -1,0 +1,4 @@
+# ORIGINES SITL demo profile.
+# This scene has no IRLock / landing beacon, so use the normal GPS/EKF LAND
+# path rather than reporting a precision-landing fallback during the recording.
+PLND_ENABLED 0

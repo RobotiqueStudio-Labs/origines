@@ -1,0 +1,1 @@
+"""ORIGINES drone scout simulation."""

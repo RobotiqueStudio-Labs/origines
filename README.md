@@ -13,7 +13,7 @@ Projet développé en public par **RobotiqueStudio Labs (RSL)**.
 - [x] Évitement d'obstacle
 - [ ] Navigation autonome (SLAM + Nav2)
 - [ ] Construction du rover réel
-- [ ] Drone éclaireur
+- [x] Drone éclaireur — palier 1 : modèle Gazebo, mission autonome et contrat de coopération
 
 ## Contenu
 
@@ -22,6 +22,7 @@ Projet développé en public par **RobotiqueStudio Labs (RSL)**.
 | `origines_description` | Modèle URDF du rover, configuration RViz |
 | `origines_sim` | Monde Gazebo (arène 4 x 4 m) et lanceur de simulation |
 | `origines_control` | Évitement d’obstacle réactif à partir du LiDAR |
+| `origines_drone` | Drone éclaireur, mission Terre-Air et replanification de démonstration |
 
 ## Environnement
 
@@ -47,6 +48,20 @@ ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2}}"
 ## RSL Academy
 
 Les collaborateurs apprennent en construisant Origines : un parcours par personne, chacun menant à une vraie pièce du rover ou du drone. Voir [`academy/`](academy/README.md) et [`CONTRIBUTEURS.md`](CONTRIBUTEURS.md).
+
+## Démo Terre-Air — Log #15
+
+```bash
+cd ~/origines_ws && colcon build --packages-select origines_drone --symlink-install
+source install/setup.bash
+ros2 launch origines_drone cooperation_demo.launch.py
+```
+
+La démo exécute une mission sans commande humaine : décollage, observation de
+la caisse, signalement, replanification, retour et atterrissage. La limite du
+palier actuel est documentée dans `src/origines_drone/README.md` : le
+planificateur de démonstration est testé et séparé afin de ne pas modifier la
+pile Nav2 validée ; son raccordement direct au costmap est le palier suivant.
 
 ## Suivi du projet
 
