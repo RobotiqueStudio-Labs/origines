@@ -45,7 +45,7 @@ Le livrable final de chaque parcours constitue la **tâche confiée par RSL**, a
 
 ## Le rythme
 
-- **Point hebdomadaire de 1 h, en ligne** (créneau fixé par RSL) : chacun montre ce qu'il a fait en 5 minutes, ce qui bloque, et la suite.
+- **Point hebdomadaire de 1 h, en ligne, le samedi de 10 h à 11 h (heure du Bénin)** : chacun montre ce qu'il a fait en 5 minutes, ce qui bloque, et la suite.
 - **Un fichier d'avancement par personne** : cochez les cases de votre parcours au fil des étapes, dans la même *pull request* que le livrable.
 - **Blocage de plus de 48 h ?** Signalez-le dans le groupe. Ce n'est pas un échec, c'est une information.
 
