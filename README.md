@@ -44,6 +44,10 @@ source ~/origines_ws/install/setup.bash
 ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.2}}"
 ```
 
+## RSL Academy
+
+Les collaborateurs apprennent en construisant Origines : un parcours par personne, chacun menant à une vraie pièce du rover ou du drone. Voir [`academy/`](academy/README.md) et [`CONTRIBUTEURS.md`](CONTRIBUTEURS.md).
+
 ## Suivi du projet
 
 Journal de bord publié sur LinkedIn : série « ORIGINES — Log #NN ».
