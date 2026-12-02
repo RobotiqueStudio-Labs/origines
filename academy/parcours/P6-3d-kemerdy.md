@@ -18,7 +18,7 @@ Modélisation Blender à partir de cotes réelles, export glTF et maillages pour
 - **Apprendre :** [manuel Blender](https://docs.blender.org/manual/en/latest/) (modélisation à l'échelle, unités en mètres), dimensions du rover dans `origines_description/urdf/origines_rover.urdf`.
 - **Livrer :** `hardware/3d/rover.blend`, à l'échelle réelle, pièces séparées (châssis, roues, LiDAR, caméra).
 - **Preuve :** rendu de face, de profil et de trois quarts.
-- [ ] Étape validée
+- [x] Étape validée
 
 ### Étape 2 · Le rover dans la simulation
 - **Livrer :** export en maillage (`.dae` ou `.glb`) et remplacement des formes simples de l'URDF par ce maillage (partie visuelle seulement, collisions inchangées).
