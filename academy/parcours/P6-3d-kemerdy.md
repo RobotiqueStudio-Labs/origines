@@ -23,7 +23,7 @@ Modélisation Blender à partir de cotes réelles, export glTF et maillages pour
 ### Étape 2 · Le rover dans la simulation
 - **Livrer :** export en maillage (`.dae` ou `.glb`) et remplacement des formes simples de l'URDF par ce maillage (partie visuelle seulement, collisions inchangées).
 - **Preuve :** capture RViz et Gazebo du nouveau rover.
-- [ ] Étape validée
+- [x] Étape validée
 
 ### Étape 3 · Le drone éclaireur
 - **Livrer :** `hardware/3d/drone.blend`, quadrirotor de classe X500 (le modèle utilisé dans la simulation PX4), hélices animables, export glTF pour ORIGINES Live.
