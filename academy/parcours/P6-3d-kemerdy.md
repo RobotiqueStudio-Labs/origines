@@ -32,7 +32,7 @@ Modélisation Blender à partir de cotes réelles, export glTF et maillages pour
 ### Étape 4 · Rendu pour la vidéo Mission 001
 - **Livrer :** une séquence animée de 10 à 20 secondes : le drone survole l'arène et repère la caisse, le rover change de chemin.
 - **Preuve :** rendu vidéo dans le dossier partagé RSL, lien dans la PR ; utilisé dans un Log.
-- [ ] Étape validée
+- [x] Étape validée
 
 ### Étape 5 · Après les examens (février 2027)
 - **Livrer, au choix :** modèle 3D du rover réel tel que construit (photos du prototype), ou prototype interactif sous Godot pour piloter le rover avec son propre code.
