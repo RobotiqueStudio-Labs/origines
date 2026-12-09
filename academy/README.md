@@ -32,6 +32,7 @@ Le livrable final de chaque parcours constitue la **tâche confiée par RSL**, a
 | [P4 · Sécurité et essais](parcours/P4-securite-essais-vicentia.md) | Vicentia BONOU | Arrêt d'urgence, arène, protocole d'essais (T-003) | Déc. 2026 |
 | [P5 · Intégration électrique](parcours/P5-integration-aretha.md) | Aretha FAGLA | Câblage, banc de test moteurs, mesures | 21 déc. 2026 |
 | [P6 · Modèles 3D et rendu](parcours/P6-3d-kemerdy.md) | Kemerdy AYIVI | Rover et drone en 3D pour la simulation et la vidéo | 1er déc. 2026 |
+| [P7 · Énergie du drone éclaireur](parcours/P7-drone-energie-edwige.md) | Edwige SODEGBE | Bilan de masse et de puissance, chaîne propulsive et distribution d'énergie du drone | 9 déc. 2026 |
 
 ## Calendrier commun
 
