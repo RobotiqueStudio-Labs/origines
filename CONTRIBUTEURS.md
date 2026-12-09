@@ -11,5 +11,6 @@ Origines est développé en public par **RobotiqueStudio Labs (RSL)**, Cotonou, 
 | Vicentia BONOU | Sécurité et essais | [P4](academy/parcours/P4-securite-essais-vicentia.md) |
 | Aretha FAGLA | Intégration électrique | [P5](academy/parcours/P5-integration-aretha.md) |
 | Kemerdy AYIVI | Modèles 3D et rendu | [P6](academy/parcours/P6-3d-kemerdy.md) |
+| Edwige SODEGBE | Énergie et propulsion du drone | [P7](academy/parcours/P7-drone-energie-edwige.md) |
 
 Les contributions de chacun sont visibles dans l'historique Git du dépôt.
