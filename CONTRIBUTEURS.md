@@ -12,5 +12,6 @@ Origines est développé en public par **RobotiqueStudio Labs (RSL)**, Cotonou, 
 | Aretha FAGLA | Intégration électrique | [P5](academy/parcours/P5-integration-aretha.md) |
 | Kemerdy AYIVI | Modèles 3D et rendu | [P6](academy/parcours/P6-3d-kemerdy.md) |
 | Edwige SODEGBE | Énergie et propulsion du drone | [P7](academy/parcours/P7-drone-energie-edwige.md) |
+| Ezechiel BARA | Diagnostic embarqué du rover (INSTI de Lokossa) | [P8](academy/parcours/P8-diagnostic-ezechiel.md) |
 
 Les contributions de chacun sont visibles dans l'historique Git du dépôt.
