@@ -3,8 +3,7 @@
 **Auteur :** Ezechiel BARA  
 **Parcours :** P8 — Diagnostic embarqué du rover  
 **Branche :** `academy/ezechiel/etape-1`  
-**Date :** 2026-12  
-**Statut :** en cours — en attente de validation RSL
+
 
 ---
 
@@ -74,10 +73,6 @@ Pour mon parcours P8, je dois créer un nœud ROS 2 qui surveille la santé du r
 | AMCL / Nav2 | Perte de localisation | Trajectoire planifiée incorrecte, risque de collision *(voir note 3)* | G3 |
 | Nœud `avoidance_node` | Crash ou arrêt inattendu | Absence de publication sur `/cmd_vel`, rover immobile ou dérive | G3 |
 
-*(1) Un mécanisme de retour (heartbeat ou accusé de réception) de l'ESP32 vers le Raspberry Pi sera nécessaire pour confirmer l'état de la liaison — décision de conception à prendre avec William (P3).*  
+*(1) Un mécanisme de retour (heartbeat ou accusé de réception) de l'ESP32 vers le Raspberry Pi sera nécessaire pour confirmer l'état de la liaison — décision de conception à prendre avec (P3).*  
 *(2) La fréquence des publications sur `/scan` et `/odom` constitue un indicateur indirect. Une mesure directe de l'utilisation CPU serait plus fiable.*  
-*(3) La covariance de localisation AMCL est publiée sur `/amcl_pose` — et non sur `/odom` qui est l'odométrie brute.*
-
----
-
-*13 modes de défaillance analysés — 14 questions à poser à l'équipe RSL.*
+*(3) Lorsque AMCL est lancé, sa covariance de localisation peut être consultée sur /amcl_pose. /odom fournit les informations d'odométrie.*
