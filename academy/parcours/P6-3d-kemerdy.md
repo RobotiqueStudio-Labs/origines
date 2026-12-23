@@ -27,7 +27,7 @@ Modélisation Blender à partir de cotes réelles, export glTF et maillages pour
 
 ### Étape 3 · Le drone éclaireur
 - **Livrer :** `hardware/3d/drone.blend`, quadrirotor de classe X500 (le modèle utilisé dans la simulation PX4), hélices animables, export glTF pour ORIGINES Live.
-- [ ] Étape validée
+- [x] Étape validée
 
 ### Étape 4 · Rendu pour la vidéo Mission 001
 - **Livrer :** une séquence animée de 10 à 20 secondes : le drone survole l'arène et repère la caisse, le rover change de chemin.
